@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RS Diwali Collection — festive fashion, gifts and décor." />
+  <title>RS DIWALI COLLECTION | Celebrate in Gold</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">✦ THE FESTIVE EDIT IS HERE — EXTRA 10% OFF WITH <b>DIWALI10</b> ✦</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="RS Diwali Collection home"><span class="brand-mark">RS</span><span><b>RS DIWALI</b><small>COLLECTION</small></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">☾</button>
+      <button class="icon-btn" id="wishlistOpen" title="Wishlist">♡ <sup id="wishCount">0</sup></button>
+      <button class="icon-btn cart-trigger" id="cartOpen" title="Shopping cart">♧ <sup id="cartCount">0</sup></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE LIGHT • THE LOVE • THE CELEBRATION</p>
+        <h1>Make this Diwali<br><em>extraordinary.</em></h1>
+        <p class="hero-text">A handpicked celebration of timeless Indian style, thoughtful gifting and festive sparkle.</p>
+        <div class="hero-buttons"><a class="btn btn-gold" href="#products">Explore the collection <span>↗</span></a><a class="text-link" href="#categories">Discover categories</a></div>
+        <div class="hero-note"><span>✧</span> Curated with love. Made for memorable moments.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div><div class="hero-stamp">FESTIVE<br><b>EDITION</b><span>✦ 2026 ✦</span></div>
+        <div class="floating-diya">✺</div>
+      </div>
+    </section>
+
+    <section class="sale-strip">
+      <div><span class="sale-kicker">A LITTLE MORE JOY</span><h2>Diwali Mega Sale</h2><p>Celebrate more, spend beautifully.</p></div>
+      <div class="sale-offer"><strong>UP TO <b>40%</b></strong><span>OFF SELECT FESTIVE FAVOURITES</span></div>
+      <div class="coupon"><span>USE CODE</span><b>FESTIVE20</b><button class="copy-coupon" data-copy="FESTIVE20">Copy code</button></div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR FESTIVE MOOD</p><h2>Shop by category</h2></div><p>Beautiful details for every celebration.</p></div>
+      <div class="category-grid">
+        <button class="category-card cat-women" data-category="Women's Collection"><span>01 / STYLE</span><b>Women's<br>Collection</b><i>Explore ↗</i></button>
+        <button class="category-card cat-men" data-category="Men's Collection"><span>02 / STYLE</span><b>Men's<br>Collection</b><i>Explore ↗</i></button>
+        <button class="category-card cat-kids" data-category="Kids Collection"><span>03 / LITTLE JOY</span><b>Kids<br>Collection</b><i>Explore ↗</i></button>
+        <button class="category-card cat-accessories" data-category="Accessories"><span>04 / DETAILS</span><b>Accessories</b><i>Explore ↗</i></button>
+        <button class="category-card cat-decor" data-category="Diwali Decorations"><span>05 / GLOW</span><b>Diwali<br>Decorations</b><i>Explore ↗</i></button>
+        <button class="category-card cat-gifts" data-category="Gift Collections"><span>06 / GIVING</span><b>Gift<br>Collections</b><i>Explore ↗</i></button>
+      </div>
+      <p class="safety-inline">Crackers collection: informational safety guidance only. We do not sell, reserve or arrange fireworks.</p>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">THE EDIT YOU'LL LOVE</p><h2>Festive favourites</h2></div><a class="text-link" href="#products" id="clearFilters">View all products ↗</a></div>
+      <div class="shop-toolbar">
+        <label class="search-box">⌕ <input id="searchInput" type="search" placeholder="Search the collection..." /></label>
+        <select id="categoryFilter" aria-label="Filter category"><option value="All">All categories</option><option>Women's Collection</option><option>Men's Collection</option><option>Kids Collection</option><option>Accessories</option><option>Diwali Decorations</option><option>Crackers Collection</option><option>Gift Collections</option></select>
+        <select id="priceFilter" aria-label="Filter price"><option value="all">Any price</option><option value="under1000">Under ₹1,000</option><option value="1000-3000">₹1,000 – ₹3,000</option><option value="3000plus">₹3,000+</option></select>
+        <select id="sortFilter" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section recent-section" id="recentSection" hidden><div class="section-heading"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2>Recently viewed</h2></div></div><div class="product-grid" id="recentGrid"></div></section>
+
+    <section class="gift-builder section" id="giftBuilder">
+      <div class="gift-copy"><p class="eyebrow">THOUGHTFUL BY DESIGN</p><h2>Build a gift box<br><em>with meaning.</em></h2><p>Mix little luxuries and festive delights into a gift that feels truly personal.</p><div class="gift-total">Your box total <strong id="giftTotal">₹0</strong></div><button class="btn btn-gold" id="addGiftBox">Add gift box to cart ↗</button></div>
+      <div class="gift-options" id="giftOptions"></div>
+    </section>
+
+    <section class="section cracker-note">
+      <div class="cracker-icon">✧</div><div><p class="eyebrow">CELEBRATE RESPONSIBLY</p><h2>Light up the joy, safely.</h2><p>Our cracker section is an informational guide only. No fireworks can be purchased or ordered through this demo. Follow current local laws, permitted time windows and pollution-control directions; buy only from licensed sellers where lawful. Choose community-friendly celebrations and never allow children to handle fireworks.</p></div>
+      <button class="btn btn-outline" id="crackerInfo">Read safety note</button>
+    </section>
+
+    <section class="section about-section" id="about"><div class="about-image"></div><div><p class="eyebrow">A CELEBRATION OF YOU</p><h2>Tradition, with<br><em>a modern glow.</em></h2><p>RS Diwali Collection brings together festive fashion, keepsakes and thoughtful gifts for the moments that become memories. Every edit is chosen to make celebrating feel special, effortless and full of warmth.</p><a class="text-link" href="#contact">Get to know us ↗</a></div></section>
+
+    <section class="newsletter" id="contact"><p class="eyebrow">LET THE FESTIVITIES FIND YOU</p><h2>A little sparkle in your inbox.</h2><p>Get collection updates, gifting inspiration and festive offers.</p><form id="newsletterForm"><input type="email" placeholder="Your email address" required /><button class="btn btn-gold">Join the list ↗</button></form><small id="newsletterMessage"></small></section>
+  </main>
+
+  <footer><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">RS</span><span><b>RS DIWALI</b><small>COLLECTION</small></span></a><p>For the light in every celebration.<br>Thoughtfully curated festive finds.</p><div class="footer-links"><a href="#about">About us</a><a href="#contact">Contact us</a><a href="#products">Shop collection</a><a href="#" id="trackOpen">Track an order</a><a href="#" id="adminOpen">Admin demo</a></div><div class="socials"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Pinterest">p</a></div></div><div class="footer-bottom"><span>© 2026 RS DIWALI COLLECTION</span><span>Made for the joy of giving ✦</span><span>Demo storefront · No real payments</span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer"><div class="drawer-head"><h3>Your shopping bag</h3><button class="close-btn" data-close>×</button></div><div id="cartItems" class="drawer-content"></div><div class="drawer-bottom"><div class="coupon-entry"><input id="couponInput" placeholder="Coupon code" /><button id="applyCoupon">Apply</button></div><p id="couponMessage" class="micro"></p><div class="totals"><span>Subtotal</span><b id="subtotal">₹0</b></div><div class="totals discount-row"><span>Discount</span><b id="discount">−₹0</b></div><div class="totals grand-total"><span>Total</span><b id="grandTotal">₹0</b></div><button class="btn btn-gold full" id="checkoutBtn">Demo checkout ↗</button><button class="whatsapp-btn full" id="whatsappBtn">Order enquiry on WhatsApp</button><small>Demo only: no payment is collected and no order is transmitted automatically.</small></div></aside>
+  <aside class="drawer" id="wishlistDrawer"><div class="drawer-head"><h3>Your wishlist</h3><button class="close-btn" data-close>×</button></div><div id="wishlistItems" class="drawer-content"></div></aside>
+
+  <div class="modal" id="productModal"><button class="close-btn modal-close" data-close>×</button><div id="productDetail"></div></div>
+  <div class="modal" id="checkoutModal"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">DEMO CHECKOUT</p><h2>Almost there.</h2><p>This is a front-end demonstration. No payment will be processed.</p><form id="checkoutForm"><input required placeholder="Full name" /><input type="tel" required placeholder="Phone number" /><textarea required placeholder="Delivery address"></textarea><button class="btn btn-gold full">Create demo order</button></form></div>
+  <div class="modal" id="trackModal"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">ORDER CARE</p><h2>Track your order</h2><p>Enter a demo order ID such as <b>RS2026-1001</b>.</p><form id="trackForm"><input id="trackId" placeholder="Order ID" required /><button class="btn btn-gold full">Check status</button></form><div id="trackingResult"></div></div>
+  <div class="modal" id="adminModal"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">STORE MANAGEMENT</p><h2>Admin access</h2><p class="micro">Demo credentials: admin / diwali2026</p><form id="adminLogin"><input id="adminUser" placeholder="Username" required /><input id="adminPass" type="password" placeholder="Password" required /><button class="btn btn-gold full">Sign in</button></form><div id="adminPanel" hidden></div></div>
+  <div class="modal" id="infoModal"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">SAFETY FIRST</p><h2>Fireworks: know before you celebrate.</h2><p>Fireworks are not available for sale or ordering on this website. Rules vary by location and can change. Check current Tamil Nadu and local authority directions, permitted products and time windows before any activity. Never use fireworks indoors, near vehicles, dry vegetation or crowds. Keep water nearby, use only in open designated areas, maintain a safe distance, and supervise children closely. Do not relight a dud; wait and soak it as advised by local safety authorities. Prefer low-noise, community-friendly celebrations.</p></div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
